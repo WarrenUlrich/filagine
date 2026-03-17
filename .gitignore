@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.egg
+*.egg-info/
+dist/
+build/
+*.log
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+.env/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Linux
+*.swp
+
+# Test results
+*.coverage
+htmlcov/
+.coverage
+
+# Node.js (if present)
+node_modules/
+npm-debug.log
+
+# Other
+*.bak
+*.tmp
+
+# Git
+*.orig
+*.rej
+*.patch
